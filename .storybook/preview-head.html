@@ -1,0 +1,134 @@
+<style>
+  @import url("https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css");
+  * {
+    -webkit-font-smoothing: antialiased;
+    box-sizing: border-box;
+  }
+  html,
+  body {
+    margin: 0px;
+    height: 100%;
+  }
+  /* a blue color as a generic focus style */
+  button:focus-visible {
+    outline: 2px solid #4a90e2 !important;
+    outline: -webkit-focus-ring-color auto 5px !important;
+  }
+  a {
+    text-decoration: none;
+  }
+
+  @import url("https://fonts.googleapis.com/css?family=Roboto:var(--heading-2-font-weight),var(--body-m-font-weight),var(--body-XXL-font-weight),var(--subtitle-XL-font-weight),600,700,var(--body-s-font-weight),var(--heading-6-font-weight),800,var(--body-l-font-weight),var(--button-m-font-weight),500,var(--heading-1-m-font-weight),400,var(--caption-m-font-weight),var(--body-XS-font-weight)|Inter:var(--body-regular-body-2-font-weight)|Open+Sans:400");
+  @font-face {
+    font-family: "Campton-Bold";
+    src: url("./static/Campton-Bold.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+  }
+
+  @font-face {
+    font-family: "Campton-Medium";
+    src: url("./static/Campton-Medium.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+  }
+
+  :root {
+    --black: rgba(0, 0, 0, 1);
+    --blue: rgba(46, 167, 175, 1);
+    --blue-100: rgba(219, 234, 254, 1);
+    --blue-600: rgba(37, 99, 235, 1);
+    --blue-gray200: rgba(226, 232, 240, 1);
+    --blue-gray600: rgba(71, 85, 105, 1);
+    --blue-gray900: rgba(15, 23, 42, 1);
+    --body-l-font-family: "Roboto", Helvetica;
+    --body-l-font-size: 18px;
+    --body-l-font-style: normal;
+    --body-l-font-weight: 400;
+    --body-l-letter-spacing: 0px;
+    --body-l-line-height: 160.0000023841858%;
+    --body-m-font-family: "Roboto", Helvetica;
+    --body-m-font-size: 16px;
+    --body-m-font-style: normal;
+    --body-m-font-weight: 400;
+    --body-m-letter-spacing: 0px;
+    --body-m-line-height: 139.9999976158142%;
+    --body-regular-body-2-font-family: "Inter", Helvetica;
+    --body-regular-body-2-font-size: 16px;
+    --body-regular-body-2-font-style: normal;
+    --body-regular-body-2-font-weight: 400;
+    --body-regular-body-2-letter-spacing: 0px;
+    --body-regular-body-2-line-height: 24px;
+    --body-s-font-family: "Roboto", Helvetica;
+    --body-s-font-size: 14px;
+    --body-s-font-style: normal;
+    --body-s-font-weight: 400;
+    --body-s-letter-spacing: 0px;
+    --body-s-line-height: 139.9999976158142%;
+    --body-XS-font-family: "Roboto", Helvetica;
+    --body-XS-font-size: 12px;
+    --body-XS-font-style: normal;
+    --body-XS-font-weight: 400;
+    --body-XS-letter-spacing: 0px;
+    --body-XS-line-height: 139.9999976158142%;
+    --body-XXL-font-family: "Roboto", Helvetica;
+    --body-XXL-font-size: 24px;
+    --body-XXL-font-style: normal;
+    --body-XXL-font-weight: 400;
+    --body-XXL-letter-spacing: 0px;
+    --body-XXL-line-height: 160.0000023841858%;
+    --branco: rgba(255, 255, 255, 1);
+    --button-m-font-family: "Roboto", Helvetica;
+    --button-m-font-size: 16px;
+    --button-m-font-style: normal;
+    --button-m-font-weight: 500;
+    --button-m-letter-spacing: 0.5px;
+    --button-m-line-height: 24px;
+    --caption-m-font-family: "Roboto", Helvetica;
+    --caption-m-font-size: 20px;
+    --caption-m-font-style: normal;
+    --caption-m-font-weight: 700;
+    --caption-m-letter-spacing: 3px;
+    --caption-m-line-height: 100%;
+    --cinza-claro: rgba(213, 213, 213, 1);
+    --coolgray-60: rgba(105, 112, 119, 1);
+    --dark-blue: rgba(0, 29, 133, 1);
+    --defaultwhite: rgba(255, 255, 255, 1);
+    --gray-800: rgba(39, 39, 42, 1);
+    --green-100: rgba(220, 252, 231, 1);
+    --green-800: rgba(22, 101, 52, 1);
+    --grey: rgba(116, 118, 120, 1);
+    --heading-1-m-font-family: "Roboto", Helvetica;
+    --heading-1-m-font-size: 72px;
+    --heading-1-m-font-style: normal;
+    --heading-1-m-font-weight: 800;
+    --heading-1-m-letter-spacing: 0px;
+    --heading-1-m-line-height: 110.00000238418579%;
+    --heading-2-font-family: "Roboto", Helvetica;
+    --heading-2-font-size: 56px;
+    --heading-2-font-style: normal;
+    --heading-2-font-weight: 800;
+    --heading-2-letter-spacing: 0px;
+    --heading-2-line-height: 110.00000238418579%;
+    --heading-6-font-family: "Roboto", Helvetica;
+    --heading-6-font-size: 24px;
+    --heading-6-font-style: normal;
+    --heading-6-font-weight: 700;
+    --heading-6-letter-spacing: 0px;
+    --heading-6-line-height: 110.00000238418579%;
+    --orange: rgba(231, 74, 0, 1);
+    --purple-100: rgba(243, 232, 255, 1);
+    --purple-800: rgba(107, 33, 168, 1);
+    --shadow-dark-m: 0px 0px 4px 0px rgba(0, 0, 0, 0.07), 0px 4px 6px -1px rgba(0, 0, 0, 0.1);
+    --shadow-dark-s: 0px 0px 2px 0px rgba(0, 0, 0, 0.07), 0px 1px 3px 0px rgba(0, 0, 0, 0.1);
+    --silver: rgba(213, 213, 213, 1);
+    --subtitle-XL-font-family: "Roboto", Helvetica;
+    --subtitle-XL-font-size: 20px;
+    --subtitle-XL-font-style: normal;
+    --subtitle-XL-font-weight: 500;
+    --subtitle-XL-letter-spacing: 0px;
+    --subtitle-XL-line-height: 110.00000238418579%;
+    --tokens-claro-color-neutral-darkest: rgba(31, 29, 29, 1);
+    --white: rgba(255, 255, 255, 1);
+  }
+</style>

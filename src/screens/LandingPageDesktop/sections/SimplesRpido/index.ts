@@ -1,0 +1,1 @@
+export { SimplesRpido } from "./SimplesRpido";

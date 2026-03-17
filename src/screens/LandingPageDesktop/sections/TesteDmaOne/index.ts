@@ -1,0 +1,1 @@
+export { TesteDmaOne } from "./TesteDmaOne";

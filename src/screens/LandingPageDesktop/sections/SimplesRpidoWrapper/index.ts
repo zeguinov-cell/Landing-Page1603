@@ -1,0 +1,1 @@
+export { SimplesRpidoWrapper } from "./SimplesRpidoWrapper";

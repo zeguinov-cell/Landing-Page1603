@@ -1,0 +1,1 @@
+export { ComeceSeuTesteDma } from "./ComeceSeuTesteDma";

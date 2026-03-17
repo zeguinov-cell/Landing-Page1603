@@ -1,0 +1,1 @@
+export { EllipsisVerticalSharp } from "./EllipsisVerticalSharp";

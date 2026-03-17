@@ -1,0 +1,1 @@
+export { IconJamIconsOutlineLogosPinterest } from "./IconJamIconsOutlineLogosPinterest";

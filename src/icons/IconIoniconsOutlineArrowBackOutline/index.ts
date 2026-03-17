@@ -1,0 +1,1 @@
+export { IconIoniconsOutlineArrowBackOutline } from "./IconIoniconsOutlineArrowBackOutline";

@@ -1,0 +1,1 @@
+export { IconIconoirArrowLeft } from "./IconIconoirArrowLeft";

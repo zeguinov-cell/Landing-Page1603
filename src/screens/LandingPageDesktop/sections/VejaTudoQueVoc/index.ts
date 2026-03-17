@@ -1,0 +1,1 @@
+export { VejaTudoQueVoc } from "./VejaTudoQueVoc";

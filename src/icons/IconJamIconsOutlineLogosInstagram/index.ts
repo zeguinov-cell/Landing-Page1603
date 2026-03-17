@@ -1,0 +1,1 @@
+export { IconJamIconsOutlineLogosInstagram } from "./IconJamIconsOutlineLogosInstagram";

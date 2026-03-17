@@ -1,0 +1,1 @@
+export { IconIoniconsFilledChevronDown } from "./IconIoniconsFilledChevronDown";

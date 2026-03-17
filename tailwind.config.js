@@ -1,0 +1,52 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ["./src/**/*.{html,js,ts,jsx,tsx}"],
+  theme: {
+    extend: {
+      colors: {
+        black: "var(--black)",
+        blue: "var(--blue)",
+        "blue-100": "var(--blue-100)",
+        "blue-600": "var(--blue-600)",
+        "blue-gray200": "var(--blue-gray200)",
+        "blue-gray600": "var(--blue-gray600)",
+        "blue-gray900": "var(--blue-gray900)",
+        branco: "var(--branco)",
+        "cinza-claro": "var(--cinza-claro)",
+        "coolgray-60": "var(--coolgray-60)",
+        "dark-blue": "var(--dark-blue)",
+        defaultwhite: "var(--defaultwhite)",
+        "gray-800": "var(--gray-800)",
+        "green-100": "var(--green-100)",
+        "green-800": "var(--green-800)",
+        grey: "var(--grey)",
+        orange: "var(--orange)",
+        "purple-100": "var(--purple-100)",
+        "purple-800": "var(--purple-800)",
+        silver: "var(--silver)",
+        "tokens-claro-color-neutral-darkest":
+          "var(--tokens-claro-color-neutral-darkest)",
+        white: "var(--white)",
+      },
+      fontFamily: {
+        "body-l": "var(--body-l-font-family)",
+        "body-m": "var(--body-m-font-family)",
+        "body-regular-body-2": "var(--body-regular-body-2-font-family)",
+        "body-s": "var(--body-s-font-family)",
+        "body-XS": "var(--body-XS-font-family)",
+        "body-XXL": "var(--body-XXL-font-family)",
+        "button-m": "var(--button-m-font-family)",
+        "caption-m": "var(--caption-m-font-family)",
+        "heading-1-m": "var(--heading-1-m-font-family)",
+        "heading-2": "var(--heading-2-font-family)",
+        "heading-6": "var(--heading-6-font-family)",
+        "subtitle-XL": "var(--subtitle-XL-font-family)",
+      },
+      boxShadow: {
+        "shadow-dark-m": "var(--shadow-dark-m)",
+        "shadow-dark-s": "var(--shadow-dark-s)",
+      },
+    },
+  },
+  plugins: [],
+};
